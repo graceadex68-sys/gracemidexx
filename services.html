@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Project Calculator (£100+) — Grace Midex</title>
+  <meta name="description" content="Pick your Website Design, Email Marketing, Booking Setup, and Automation services starting from £100. Instant live project calculator with £5 mandatory consultation." />
+  <link rel="icon" type="image/svg+xml" href="images/g-midex-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-top">
+        <span class="mono-tag">INITIALIZING CALCULATOR</span>
+        <span class="mono-tag" id="preloader-module">[01/05] G MIDEX CORE</span>
+      </div>
+      <div class="preloader-brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#131313" stroke="rgba(182,244,25,0.45)" stroke-width="2" />
+          <path d="M44 22H28C22.4772 22 18 26.4772 18 32C18 37.5228 22.4772 42 28 42H37V32.5H28.5" stroke="#b6f419" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="46" cy="42" r="4" fill="#b6f419" />
+        </svg>
+        <span class="brand-wordmark">G <span class="accent">MIDEX</span></span>
+      </div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-bottom">
+        <span class="mono-tag">LOADING PLATFORMS</span>
+        <span class="mono-tag"><span id="preloader-pct">0</span> / 100</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Top Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Grace Midex Home" data-magnetic>
+        <svg class="brand-mark-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#131313" stroke="rgba(182,244,25,0.45)" stroke-width="2" />
+          <path d="M44 22H28C22.4772 22 18 26.4772 18 32C18 37.5228 22.4772 42 28 42H37V32.5H28.5" stroke="#b6f419" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="46" cy="42" r="4" fill="#b6f419" />
+        </svg>
+        <div class="brand-wordmark-wrap">
+          <span class="brand-wordmark-sm">G <span class="accent">MIDEX</span></span>
+          <span class="brand-sub">GRACE MIDEX</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="index.html#portfolio" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Consultation (£5)</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime hide-sm" data-magnetic>
+          <span>WHATSAPP US</span>
+          <span class="arrow">↗</span>
+        </a>
+        <button class="pill-btn pill-menu" id="menu-toggle" aria-expanded="false" aria-controls="menu-overlay" data-magnetic>
+          <span>MENU</span>
+          <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Menu Overlay -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="container menu-overlay-inner">
+      <div class="menu-top">
+        <span class="mono-tag accent">NAVIGATION // G MIDEX (GRACE MIDEX)</span>
+        <button class="pill-btn pill-ghost" id="menu-close">CLOSE ×</button>
+      </div>
+      <ul class="menu-links">
+        <li><a href="index.html" class="menu-item"><span class="mono-idx">01</span><span>Home</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="services.html" class="menu-item"><span class="mono-idx">02</span><span>Services &amp; Project Calculator (£100+)</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="index.html#portfolio" class="menu-item"><span class="mono-idx">03</span><span>12 Niche Portfolio Samples</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="contact.html" class="menu-item"><span class="mono-idx">04</span><span>Book Consultation (£5 Compulsory)</span><span class="menu-arrow">↗</span></a></li>
+      </ul>
+      <div class="menu-footer">
+        <div class="menu-contact-item">
+          <span class="mono-tag">EMAIL</span>
+          <a href="mailto:graceadex68@gmail.com">graceadex68@gmail.com</a>
+        </div>
+        <div class="menu-contact-item">
+          <span class="mono-tag">WHATSAPP</span>
+          <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer">+44 7533 979613</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span class="accent">Services &amp; Calculator</span>
+        </div>
+        <h1>Every Platform. <span class="accent">Starting at £100.</span></h1>
+        <p>
+          Click any service or platform below to add it to your project calculator. Watch your live total update automatically — including the compulsory <strong>£5 consultation fee</strong> — then submit directly via WhatsApp or Email.
+        </p>
+      </div>
+    </section>
+
+    <!-- Full Services & Platforms Picker -->
+    <section class="section section-surface-1" id="services-calculator">
+      <div class="container">
+        <div class="filter-bar reveal" data-target=".service-card">
+          <button type="button" class="filter-btn active" data-filter="all">All Services (04)</button>
+          <button type="button" class="filter-btn" data-filter="website">01. Website Design</button>
+          <button type="button" class="filter-btn" data-filter="email">02. Email Marketing</button>
+          <button type="button" class="filter-btn" data-filter="booking">03. Booking Setup</button>
+          <button type="button" class="filter-btn" data-filter="automation">04. Automation &amp; Integration</button>
+        </div>
+
+        <div class="services-stack">
+          <!-- 01. Website Design -->
+          <article class="service-card spotlight-card reveal" data-category="website">
+            <div class="service-head">
+              <div>
+                <span class="mono-tag accent">01 / 04 // WEBSITE DESIGN</span>
+                <h3 class="service-title">High-Converting Website Design</h3>
+              </div>
+              <div class="price-badge">
+                <span class="price-label">STARTS AT</span>
+                <span class="price-val">£100 <small>/ platform</small></span>
+              </div>
+            </div>
+            <p class="service-copy">
+              Custom responsive websites, landing pages, and e-commerce storefronts engineered for speed, SEO, and conversion. Select the platform(s) you need:
+            </p>
+            <div class="platform-grid">
+              <button type="button" class="platform-chip" data-service-id="wp-site" data-label="Website Design — WordPress / Elementor" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>WordPress / Elementor</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="webflow-site" data-label="Website Design — Webflow" data-price="150">
+                <span class="chip-left"><span class="chip-check"></span><span>Webflow</span></span>
+                <span class="chip-price">£150</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="shopify-site" data-label="Website Design — Shopify Store" data-price="200">
+                <span class="chip-left"><span class="chip-check"></span><span>Shopify Store</span></span>
+                <span class="chip-price">£200</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="wix-site" data-label="Website Design — Wix / Wix Studio" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Wix / Wix Studio</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="squarespace-site" data-label="Website Design — Squarespace" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Squarespace</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="framer-site" data-label="Website Design — Framer" data-price="150">
+                <span class="chip-left"><span class="chip-check"></span><span>Framer</span></span>
+                <span class="chip-price">£150</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="ghl-site" data-label="Website Design — GoHighLevel Sites" data-price="120">
+                <span class="chip-left"><span class="chip-check"></span><span>GoHighLevel Sites</span></span>
+                <span class="chip-price">£120</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="custom-code-site" data-label="Website Design — Custom HTML / React" data-price="180">
+                <span class="chip-left"><span class="chip-check"></span><span>Custom HTML / React</span></span>
+                <span class="chip-price">£180</span>
+              </button>
+            </div>
+            <div class="service-footer">
+              <span class="mono-tag">DELIVERABLES: UI/UX DESIGN • MOBILE RESPONSIVE • SEO SETUP • SPEED OPTIMIZATION</span>
+              <button type="button" class="pill-btn pill-lime open-modal-btn">OPEN CALCULATOR POPUP ↗</button>
+            </div>
+          </article>
+
+          <!-- 02. Email Marketing -->
+          <article class="service-card spotlight-card reveal" data-category="email">
+            <div class="service-head">
+              <div>
+                <span class="mono-tag accent">02 / 04 // EMAIL MARKETING</span>
+                <h3 class="service-title">Email Marketing &amp; Lifecycle Flows</h3>
+              </div>
+              <div class="price-badge">
+                <span class="price-label">STARTS AT</span>
+                <span class="price-val">£100 <small>/ platform</small></span>
+              </div>
+            </div>
+            <p class="service-copy">
+              Branded email templates, automated welcome &amp; abandoned cart sequences, list segmentation, and deliverability setup (SPF/DKIM/DMARC):
+            </p>
+            <div class="platform-grid">
+              <button type="button" class="platform-chip" data-service-id="klaviyo-email" data-label="Email Marketing — Klaviyo Flows" data-price="120">
+                <span class="chip-left"><span class="chip-check"></span><span>Klaviyo</span></span>
+                <span class="chip-price">£120</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="mailchimp-email" data-label="Email Marketing — Mailchimp" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Mailchimp</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="activecampaign-email" data-label="Email Marketing — ActiveCampaign" data-price="120">
+                <span class="chip-left"><span class="chip-check"></span><span>ActiveCampaign</span></span>
+                <span class="chip-price">£120</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="hubspot-email" data-label="Email Marketing — HubSpot" data-price="140">
+                <span class="chip-left"><span class="chip-check"></span><span>HubSpot Email</span></span>
+                <span class="chip-price">£140</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="kit-email" data-label="Email Marketing — Kit (ConvertKit)" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Kit (ConvertKit)</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="brevo-email" data-label="Email Marketing — Brevo" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Brevo</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="omnisend-email" data-label="Email Marketing — Omnisend" data-price="110">
+                <span class="chip-left"><span class="chip-check"></span><span>Omnisend</span></span>
+                <span class="chip-price">£110</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="mailerlite-email" data-label="Email Marketing — MailerLite / Beehiiv" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>MailerLite / Beehiiv</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+            </div>
+            <div class="service-footer">
+              <span class="mono-tag">DELIVERABLES: FLOWS • SEGMENTATION • TEMPLATES • DOMAIN AUTHENTICATION</span>
+              <button type="button" class="pill-btn pill-lime open-modal-btn">OPEN CALCULATOR POPUP ↗</button>
+            </div>
+          </article>
+
+          <!-- 03. Booking Setup -->
+          <article class="service-card spotlight-card reveal" data-category="booking">
+            <div class="service-head">
+              <div>
+                <span class="mono-tag accent">03 / 04 // BOOKING SETUP</span>
+                <h3 class="service-title">Smart Booking &amp; Scheduling Systems</h3>
+              </div>
+              <div class="price-badge">
+                <span class="price-label">STARTS AT</span>
+                <span class="price-val">£100 <small>/ platform</small></span>
+              </div>
+            </div>
+            <p class="service-copy">
+              Zero-friction appointment booking, calendar sync, deposit payment collection, automated SMS/email reminders, and website embedding:
+            </p>
+            <div class="platform-grid">
+              <button type="button" class="platform-chip" data-service-id="calendly-book" data-label="Booking Setup — Calendly" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Calendly</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="acuity-book" data-label="Booking Setup — Acuity Scheduling" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Acuity Scheduling</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="simplybook-book" data-label="Booking Setup — SimplyBook.me" data-price="110">
+                <span class="chip-left"><span class="chip-check"></span><span>SimplyBook.me</span></span>
+                <span class="chip-price">£110</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="tidycal-book" data-label="Booking Setup — TidyCal" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>TidyCal</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="square-book" data-label="Booking Setup — Square Appointments" data-price="110">
+                <span class="chip-left"><span class="chip-check"></span><span>Square Appointments</span></span>
+                <span class="chip-price">£110</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="fresha-book" data-label="Booking Setup — Vagaro / Fresha" data-price="120">
+                <span class="chip-left"><span class="chip-check"></span><span>Vagaro / Fresha</span></span>
+                <span class="chip-price">£120</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="calcom-book" data-label="Booking Setup — Cal.com" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Cal.com</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="ghl-book" data-label="Booking Setup — GoHighLevel Calendar" data-price="120">
+                <span class="chip-left"><span class="chip-check"></span><span>GoHighLevel Calendar</span></span>
+                <span class="chip-price">£120</span>
+              </button>
+            </div>
+            <div class="service-footer">
+              <span class="mono-tag">DELIVERABLES: CALENDAR SYNC • PAYMENTS • REMINDERS • WEBSITE EMBED</span>
+              <button type="button" class="pill-btn pill-lime open-modal-btn">OPEN CALCULATOR POPUP ↗</button>
+            </div>
+          </article>
+
+          <!-- 04. Automation & Integration -->
+          <article class="service-card spotlight-card reveal" data-category="automation">
+            <div class="service-head">
+              <div>
+                <span class="mono-tag accent">04 / 04 // AUTOMATION &amp; INTEGRATION</span>
+                <h3 class="service-title">Workflow Automation &amp; API Integrations</h3>
+              </div>
+              <div class="price-badge">
+                <span class="price-label">STARTS AT</span>
+                <span class="price-val">£100 <small>/ platform</small></span>
+              </div>
+            </div>
+            <p class="service-copy">
+              Eliminate manual data entry. We connect your website, CRM, forms, payment gateways, and email tools into reliable automated pipelines:
+            </p>
+            <div class="platform-grid">
+              <button type="button" class="platform-chip" data-service-id="zapier-auto" data-label="Automation — Zapier" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Zapier</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="make-auto" data-label="Automation — Make.com" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Make.com</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="n8n-auto" data-label="Automation — n8n" data-price="120">
+                <span class="chip-left"><span class="chip-check"></span><span>n8n</span></span>
+                <span class="chip-price">£120</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="ghl-auto" data-label="Automation — GoHighLevel Workflows" data-price="140">
+                <span class="chip-left"><span class="chip-check"></span><span>GoHighLevel Workflows</span></span>
+                <span class="chip-price">£140</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="hubspot-auto" data-label="Automation — HubSpot Workflows" data-price="130">
+                <span class="chip-left"><span class="chip-check"></span><span>HubSpot Workflows</span></span>
+                <span class="chip-price">£130</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="airtable-auto" data-label="Automation — Airtable Automations" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Airtable Automations</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="pabbly-auto" data-label="Automation — Pabbly Connect" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Pabbly Connect</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="webhook-auto" data-label="Automation — Custom Webhooks &amp; APIs" data-price="150">
+                <span class="chip-left"><span class="chip-check"></span><span>Webhooks &amp; Custom APIs</span></span>
+                <span class="chip-price">£150</span>
+              </button>
+            </div>
+            <div class="service-footer">
+              <span class="mono-tag">DELIVERABLES: MULTI-STEP WORKFLOWS • ERROR HANDLING • CRM SYNC • TESTING</span>
+              <button type="button" class="pill-btn pill-lime open-modal-btn">OPEN CALCULATOR POPUP ↗</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inline Live Calculator Banner -->
+        <div class="calc-banner-card reveal">
+          <div class="calc-banner-info">
+            <span class="mono-tag accent">LIVE PROJECT CALCULATOR</span>
+            <h3>Ready to see your itemized total?</h3>
+            <p id="inline-calc-count">Select services above • £5 mandatory consultation included</p>
+          </div>
+          <div class="calc-banner-right">
+            <div class="calc-total-pill">
+              <span>TOTAL (INCL. £5 CONSULTATION)</span>
+              <strong id="inline-calc-total">£5</strong>
+            </div>
+            <button type="button" class="pill-btn pill-lime pill-lg open-modal-btn" data-magnetic>
+              <span>POPUP CALCULATOR &amp; SUBMIT ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link">
+          <svg class="brand-mark-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#131313" stroke="rgba(182,244,25,0.45)" stroke-width="2" />
+            <path d="M44 22H28C22.4772 22 18 26.4772 18 32C18 37.5228 22.4772 42 28 42H37V32.5H28.5" stroke="#b6f419" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="46" cy="42" r="4" fill="#b6f419" />
+          </svg>
+          <div class="brand-wordmark-wrap">
+            <span class="brand-wordmark-sm">G <span class="accent">MIDEX</span></span>
+            <span class="brand-sub">GRACE MIDEX</span>
+          </div>
+        </a>
+        <p class="footer-copy">
+          High-impact website design, email marketing, booking setups, and workflow automation across all major platforms — starting at £100.
+        </p>
+      </div>
+      <div class="footer-col">
+        <span class="mono-tag accent">SERVICES (£100+)</span>
+        <a href="services.html">01. Website Design</a>
+        <a href="services.html">02. Email Marketing</a>
+        <a href="services.html">03. Booking Setup</a>
+        <a href="services.html">04. Automation &amp; Integration</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono-tag accent">PAGES</span>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services &amp; Calculator</a>
+        <a href="index.html#portfolio">Portfolio (12 Niches)</a>
+        <a href="contact.html">Book Consultation (£5)</a>
+      </div>
+      <div class="footer-col">
+        <span class="mono-tag accent">CONNECT</span>
+        <a href="mailto:graceadex68@gmail.com">graceadex68@gmail.com</a>
+        <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer">+44 7533 979613 (WhatsApp)</a>
+        <a href="contact.html">£5 Compulsory Consultation ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year">2026</span> Grace Midex (G MIDEX). All rights reserved.</span>
+      <span class="mono-tag">DESIGNED &amp; AUTOMATED WITH PRECISION</span>
+    </div>
+  </footer>
+
+  <!-- Floating Calculator Popup Bar -->
+  <div class="calc-floating-popup" id="calc-floating-popup" aria-live="polite">
+    <div class="calc-popup-meta">
+      <span class="calc-popup-count" id="calc-popup-count">0 SERVICES PICKED</span>
+      <span class="calc-popup-total" id="calc-popup-total">£5 TOTAL</span>
+      <span class="calc-popup-sub">Includes £5 compulsory consultation</span>
+    </div>
+    <button type="button" class="pill-btn pill-lime open-modal-btn">VIEW &amp; SUBMIT ↗</button>
+  </div>
+
+  <!-- Floating Quick Contact -->
+  <div class="floating-bar" aria-label="Quick Contact">
+    <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime" data-magnetic>
+      <span>WHATSAPP CHAT</span>
+      <span class="arrow">↗</span>
+    </a>
+    <button type="button" class="float-icon-btn open-modal-btn" aria-label="Open Project Calculator Modal" data-magnetic>🧮</button>
+  </div>
+
+  <!-- Project Calculator Modal -->
+  <div class="modal-backdrop" id="quote-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="mono-tag accent">G MIDEX // PROJECT CALCULATOR</span>
+          <h3 id="modal-title">Your Custom Project Quote (£100+ / Service)</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      </div>
+      <div class="calc-breakdown-box" id="calc-breakdown-box"></div>
+      <div class="calc-grand-row">
+        <span>ESTIMATED TOTAL (INCL. £5 CONSULTATION)</span>
+        <strong id="calc-grand-total">£5</strong>
+      </div>
+      <form id="modal-form">
+        <div class="form-row" style="margin-bottom: 12px;">
+          <div class="form-group">
+            <label for="m-email">Your Email <span class="req">*</span></label>
+            <input type="email" id="m-email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="m-phone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="m-phone" placeholder="+44 7xxx xxx xxx" required />
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom: 12px;">
+          <label for="m-details">Project Goal / Notes</label>
+          <textarea id="m-details" rows="2" placeholder="Briefly describe your business and timeline..."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="pill-btn pill-lime pill-lg">SUBMIT VIA WHATSAPP ↗</button>
+          <button type="button" id="modal-email-btn" class="pill-btn pill-ghost pill-lg">SUBMIT VIA EMAIL ↗</button>
+          <button type="button" id="clear-calc-btn" class="pill-btn pill-dark">CLEAR</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grace Midex (G MIDEX) — Web Design, Email Marketing, Booking &amp; Automation</title>
+  <meta name="description" content="Grace Midex builds high-converting websites, automated email marketing flows, booking systems, and end-to-end integrations starting from £100." />
+  <link rel="icon" type="image/svg+xml" href="images/g-midex-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Custom Magnetic Cursor -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-top">
+        <span class="mono-tag">INITIALIZING STUDIO</span>
+        <span class="mono-tag" id="preloader-module">[01/05] G MIDEX CORE</span>
+      </div>
+      <div class="preloader-brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#131313" stroke="rgba(182,244,25,0.45)" stroke-width="2" />
+          <path d="M44 22H28C22.4772 22 18 26.4772 18 32C18 37.5228 22.4772 42 28 42H37V32.5H28.5" stroke="#b6f419" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="46" cy="42" r="4" fill="#b6f419" />
+        </svg>
+        <span class="brand-wordmark">G <span class="accent">MIDEX</span></span>
+      </div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="preloader-bottom">
+        <span class="mono-tag">GRACE MIDEX DIGITAL</span>
+        <span class="mono-tag"><span id="preloader-pct">0</span> / 100</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fixed Top Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Grace Midex Home" data-magnetic>
+        <svg class="brand-mark-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#131313" stroke="rgba(182,244,25,0.45)" stroke-width="2" />
+          <path d="M44 22H28C22.4772 22 18 26.4772 18 32C18 37.5228 22.4772 42 28 42H37V32.5H28.5" stroke="#b6f419" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="46" cy="42" r="4" fill="#b6f419" />
+        </svg>
+        <div class="brand-wordmark-wrap">
+          <span class="brand-wordmark-sm">G <span class="accent">MIDEX</span></span>
+          <span class="brand-sub">GRACE MIDEX</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="contact.html" class="nav-link">Consultation (£5)</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime hide-sm" data-magnetic>
+          <span>WHATSAPP US</span>
+          <span class="arrow">↗</span>
+        </a>
+        <button class="pill-btn pill-menu" id="menu-toggle" aria-expanded="false" aria-controls="menu-overlay" data-magnetic>
+          <span>MENU</span>
+          <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Menu Overlay -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="container menu-overlay-inner">
+      <div class="menu-top">
+        <span class="mono-tag accent">NAVIGATION // G MIDEX (GRACE MIDEX)</span>
+        <button class="pill-btn pill-ghost" id="menu-close">CLOSE ×</button>
+      </div>
+      <ul class="menu-links">
+        <li><a href="index.html" class="menu-item"><span class="mono-idx">01</span><span>Home</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="#about" class="menu-item"><span class="mono-idx">02</span><span>About Grace Midex</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="services.html" class="menu-item"><span class="mono-idx">03</span><span>Services &amp; Project Calculator (£100+)</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="#portfolio" class="menu-item"><span class="mono-idx">04</span><span>12 Niche Portfolio Samples</span><span class="menu-arrow">↗</span></a></li>
+        <li><a href="contact.html" class="menu-item"><span class="mono-idx">05</span><span>Book Consultation (£5 Compulsory)</span><span class="menu-arrow">↗</span></a></li>
+      </ul>
+      <div class="menu-footer">
+        <div class="menu-contact-item">
+          <span class="mono-tag">EMAIL</span>
+          <a href="mailto:graceadex68@gmail.com">graceadex68@gmail.com</a>
+        </div>
+        <div class="menu-contact-item">
+          <span class="mono-tag">WHATSAPP</span>
+          <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer">+44 7533 979613</a>
+        </div>
+        <div class="menu-contact-item">
+          <span class="mono-tag">CONSULTATION</span>
+          <a href="contact.html">£5 Compulsory Strategy Session ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 01. HERO SECTION WITH GENERATED 3D GLOBE VIDEO -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <canvas id="hero-canvas" width="1280" height="720"></canvas>
+        <video id="hero-video" autoplay muted loop playsinline></video>
+        <div class="hero-vignette"></div>
+        <div class="hero-grid-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="eyebrow-pill reveal">
+          <span class="pulse-dot"></span>
+          <span>GRACE MIDEX • WEBSITES, EMAIL &amp; BOOKING FROM £100</span>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Websites, Email &amp; <span class="accent">Booking Systems</span> Built to Convert Worldwide.
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          Welcome to <strong>Grace Midex (G MIDEX)</strong>. I design high-converting websites, automated email marketing flows, and smart booking setups across all major platforms — starting from <strong>£100</strong> per service, backed by a <strong>£5 compulsory strategy consultation</strong>.
+        </p>
+
+        <div class="hero-cta-row reveal">
+          <a href="services.html" class="pill-btn pill-lime pill-lg" data-magnetic>
+            <span>PICK SERVICES &amp; CALCULATE (£100+)</span>
+            <span class="arrow">→</span>
+          </a>
+          <a href="contact.html" class="pill-btn pill-dark pill-lg" data-magnetic>
+            <span>BOOK CONSULTATION (£5)</span>
+            <span class="arrow">↗</span>
+          </a>
+          <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer" class="pill-btn pill-ghost pill-lg" data-magnetic>
+            <span>WHATSAPP CHAT</span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics-bar reveal">
+          <div class="metric-box spotlight-card">
+            <div class="metric-val"><span class="count-up" data-target="140">0</span><span class="accent">+</span></div>
+            <div class="metric-label">PROJECTS DELIVERED</div>
+          </div>
+          <div class="metric-box spotlight-card">
+            <div class="metric-val"><span class="count-up" data-target="12">0</span><span class="accent">+</span></div>
+            <div class="metric-label">INDUSTRY NICHES</div>
+          </div>
+          <div class="metric-box spotlight-card">
+            <div class="metric-val"><span class="count-up" data-target="98">0</span><span class="accent">%</span></div>
+            <div class="metric-label">CLIENT SATISFACTION</div>
+          </div>
+          <div class="metric-box spotlight-card counttime-box">
+            <div class="counttime-digits" id="counttime-display">02d : 14h : 36m : 00s</div>
+            <div class="metric-label"><span class="pulse-dot-sm"></span> NEXT EXPRESS SLOT CLOSES</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform Marquee -->
+    <div class="marquee-band" aria-label="Supported Platforms">
+      <div class="marquee-track">
+        <span>WEBFLOW</span><span class="dot">•</span>
+        <span>WORDPRESS</span><span class="dot">•</span>
+        <span>SHOPIFY</span><span class="dot">•</span>
+        <span>FRAMER</span><span class="dot">•</span>
+        <span>WIX STUDIO</span><span class="dot">•</span>
+        <span>SQUARESPACE</span><span class="dot">•</span>
+        <span>KLAVIYO</span><span class="dot">•</span>
+        <span>MAILCHIMP</span><span class="dot">•</span>
+        <span>ACTIVECAMPAIGN</span><span class="dot">•</span>
+        <span>CALENDLY</span><span class="dot">•</span>
+        <span>ACUITY</span><span class="dot">•</span>
+        <span>ZAPIER</span><span class="dot">•</span>
+        <span>MAKE.COM</span><span class="dot">•</span>
+        <span>GOHIGHLEVEL</span><span class="dot">•</span>
+        <!-- Seamless loop -->
+        <span>WEBFLOW</span><span class="dot">•</span>
+        <span>WORDPRESS</span><span class="dot">•</span>
+        <span>SHOPIFY</span><span class="dot">•</span>
+        <span>FRAMER</span><span class="dot">•</span>
+        <span>WIX STUDIO</span><span class="dot">•</span>
+        <span>SQUARESPACE</span><span class="dot">•</span>
+        <span>KLAVIYO</span><span class="dot">•</span>
+        <span>MAILCHIMP</span><span class="dot">•</span>
+        <span>ACTIVECAMPAIGN</span><span class="dot">•</span>
+        <span>CALENDLY</span><span class="dot">•</span>
+        <span>ACUITY</span><span class="dot">•</span>
+        <span>ZAPIER</span><span class="dot">•</span>
+        <span>MAKE.COM</span><span class="dot">•</span>
+        <span>GOHIGHLEVEL</span>
+      </div>
+    </div>
+
+    <!-- 02. ABOUT GRACE MIDEX -->
+    <section class="section section-surface-2" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-index">(02) ABOUT GRACE MIDEX</span>
+          <h2 class="section-title">Design Precision Meets <span class="muted">Hands-Free</span> Automation.</h2>
+          <p class="section-desc">
+            Most businesses lose leads between a pretty website, an unconfigured inbox, and a clunky calendar. Grace Midex unifies your entire digital engine — web, email, booking, and automation — so every visitor turns into a paying client.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="bento-card spotlight-card tilt-card reveal">
+            <div class="card-top-row">
+              <span class="mono-tag accent">APPROACH COMPARISON</span>
+              <div class="toggle-pills" role="tablist" aria-label="Compare Agency Approach">
+                <button type="button" class="toggle-pill active" data-compare="grace" role="tab">Grace Midex</button>
+                <button type="button" class="toggle-pill" data-compare="others" role="tab">Typical Freelancers</button>
+              </div>
+            </div>
+            <h3 class="card-heading" id="compare-title">Full-Stack Growth Execution</h3>
+            <ul class="compare-list" id="compare-list">
+              <li><span class="check accent">✓</span> Transparent pricing starting at <strong>£100</strong> per service &amp; platform</li>
+              <li><span class="check accent">✓</span> Website, email, booking &amp; automation connected seamlessly</li>
+              <li><span class="check accent">✓</span> Mobile-first, fast-loading, conversion-engineered UI</li>
+              <li><span class="check accent">✓</span> Direct WhatsApp (+44 7533 979613) &amp; email support with fast turnaround</li>
+            </ul>
+          </div>
+
+          <div class="bento-card spotlight-card tilt-card reveal">
+            <div class="card-top-row">
+              <span class="mono-tag">SYSTEM BENCHMARKS</span>
+              <span class="status-badge"><span class="pulse-dot-sm"></span> VERIFIED</span>
+            </div>
+            <div class="benchmark-grid">
+              <div class="bench-item">
+                <span class="bench-num accent"><span class="count-up" data-target="99">0</span>/100</span>
+                <span class="bench-label">CORE WEB VITALS</span>
+              </div>
+              <div class="bench-item">
+                <span class="bench-num">+<span class="count-up" data-target="310">0</span>%</span>
+                <span class="bench-label">AVG. PIPELINE LIFT</span>
+              </div>
+              <div class="bench-item">
+                <span class="bench-num"><span class="count-up" data-target="15">0</span>h+</span>
+                <span class="bench-label">WEEKLY TIME SAVED</span>
+              </div>
+              <div class="bench-item">
+                <span class="bench-num">&lt; <span class="count-up" data-target="2">0</span>h</span>
+                <span class="bench-label">RESPONSE SLA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-strip reveal">
+          <div class="process-step spotlight-card">
+            <span class="mono-tag accent">STEP 01</span>
+            <h4>£5 Consultation &amp; Scope</h4>
+            <p>Book your compulsory £5 strategy session and pick your services from £100+.</p>
+          </div>
+          <div class="process-step spotlight-card">
+            <span class="mono-tag accent">STEP 02</span>
+            <h4>Design &amp; Flow</h4>
+            <p>High-contrast UI, responsive layouts, and automated customer journeys.</p>
+          </div>
+          <div class="process-step spotlight-card">
+            <span class="mono-tag accent">STEP 03</span>
+            <h4>Integrate &amp; Test</h4>
+            <p>Connect forms, calendars, CRM, webhooks, and email triggers end-to-end.</p>
+          </div>
+          <div class="process-step spotlight-card">
+            <span class="mono-tag accent">STEP 04</span>
+            <h4>Launch &amp; Handover</h4>
+            <p>Live deployment, speed checks, and full walkthrough documentation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. QUICK SERVICE PICKER & LIVE CALCULATOR PREVIEW -->
+    <section class="section section-surface-1" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-index">(03) QUICK SERVICE PICKER</span>
+          <h2 class="section-title">Select Your Services. <span class="accent">Starting at £100.</span></h2>
+          <p class="section-desc">
+            Click any service below to add it to your live project calculator. Every order includes a compulsory <strong>£5 strategy consultation</strong> so we map everything clearly before building.
+          </p>
+        </div>
+
+        <div class="services-stack">
+          <article class="service-card spotlight-card reveal">
+            <div class="service-head">
+              <div>
+                <span class="mono-tag accent">POPULAR SERVICES // £100+ EACH</span>
+                <h3 class="service-title">Pick &amp; Combine What Your Business Needs</h3>
+              </div>
+              <div class="price-badge">
+                <span class="price-label">STARTS AT</span>
+                <span class="price-val">£100 <small>/ service</small></span>
+              </div>
+            </div>
+            <div class="platform-grid">
+              <button type="button" class="platform-chip" data-service-id="web-business" data-label="Custom Business Website" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Custom Business Website</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="web-ecommerce" data-label="E-Commerce Online Store" data-price="200">
+                <span class="chip-left"><span class="chip-check"></span><span>E-Commerce Online Store</span></span>
+                <span class="chip-price">£200</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="email-setup" data-label="Email Marketing &amp; Flows" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Email Marketing &amp; Flows</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="booking-setup" data-label="Booking &amp; Calendar Setup" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Booking &amp; Calendar Setup</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="automation-flow" data-label="Workflow &amp; CRM Automation" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>Workflow &amp; CRM Automation</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+              <button type="button" class="platform-chip" data-service-id="seo-speed" data-label="SEO &amp; Speed Optimisation" data-price="100">
+                <span class="chip-left"><span class="chip-check"></span><span>SEO &amp; Speed Optimisation</span></span>
+                <span class="chip-price">£100</span>
+              </button>
+            </div>
+            <div class="service-footer">
+              <span class="mono-tag">WANT ALL 25+ PLATFORMS? EXPLORE THE FULL CALCULATOR</span>
+              <a href="services.html" class="pill-btn pill-dark">ALL SERVICES &amp; PLATFORMS →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Live Calculator Banner -->
+        <div class="calc-banner-card reveal">
+          <div class="calc-banner-info">
+            <span class="mono-tag accent">LIVE PROJECT CALCULATOR</span>
+            <h3>Your Estimated Project Investment</h3>
+            <p id="inline-calc-count">Select services above • £5 mandatory consultation included</p>
+          </div>
+          <div class="calc-banner-right">
+            <div class="calc-total-pill">
+              <span>TOTAL (INCL. £5 CONSULTATION)</span>
+              <strong id="inline-calc-total">£5</strong>
+            </div>
+            <button type="button" class="pill-btn pill-lime pill-lg open-modal-btn" data-magnetic>
+              <span>VIEW &amp; SUBMIT QUOTE ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. PORTFOLIO SECTION (10 NICHES WITH REAL HOMEPAGE IMAGES + URLS) -->
+    <section class="section section-surface-2" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-index">(04) PORTFOLIO &amp; LIVE NICHE SAMPLES</span>
+          <h2 class="section-title">Explore <span class="accent">12 Industry Niches</span> &amp; Live Website Styles.</h2>
+          <p class="section-desc">
+            Browse real homepage previews across 12 niches — including Fashion, Plumbing, Cleaning, Purified Water, Custom Concessions, Podcast &amp; Consulting, Dental, Real Estate, Roofing, Landscaping, Construction, and Restaurants. Click any card to inspect the live URL.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" data-target=".portfolio-card">
+          <button type="button" class="filter-btn active" data-filter="all">All 12 Niches</button>
+          <button type="button" class="filter-btn" data-filter="ecommerce">E-Commerce &amp; Retail</button>
+          <button type="button" class="filter-btn" data-filter="homeservices">Home &amp; Construction</button>
+          <button type="button" class="filter-btn" data-filter="hospitality">Food &amp; Restaurants</button>
+          <button type="button" class="filter-btn" data-filter="professional">Health, Media &amp; Property</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Sample 1: Fashion / Apparel (User Provided URL) -->
+          <article class="portfolio-card spotlight-card reveal" data-category="ecommerce">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.americanapparel.com/us/en/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/01-fashion.jpg" alt="American Apparel Fashion E-Commerce Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 01 • FASHION</span>
+                <a href="https://www.americanapparel.com/us/en/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Fashion &amp; Apparel E-Commerce</span>
+                <span class="mono-tag muted">SHOPIFY / CUSTOM</span>
+              </div>
+              <h3>American Apparel — Storefront Style</h3>
+              <p>Minimalist fashion storefront with lookbook grids, instant product filtering, cart automation, and Klaviyo email flows.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.americanapparel.com/us/en/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">americanapparel.com/us/en ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 2: Plumbing -->
+          <article class="portfolio-card spotlight-card reveal" data-category="homeservices">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.rotorooter.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/02-plumbing.jpg" alt="Plumbing Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 02 • PLUMBING</span>
+                <a href="https://www.rotorooter.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Plumbing &amp; Emergency Repair</span>
+                <span class="mono-tag muted">BOOKING + LEAD GEN</span>
+              </div>
+              <h3>Roto-Rooter — Plumbing Service Style</h3>
+              <p>High-urgency local service layout with 24/7 dispatch booking, postcode lookup, click-to-call header, and instant quote capture.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.rotorooter.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">rotorooter.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 3: Cleaning -->
+          <article class="portfolio-card spotlight-card reveal" data-category="homeservices">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.mollymaid.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/03-cleaning.jpg" alt="Cleaning Service Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 03 • CLEANING</span>
+                <a href="https://www.mollymaid.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Home &amp; Commercial Cleaning</span>
+                <span class="mono-tag muted">BOOKING + ESTIMATES</span>
+              </div>
+              <h3>Molly Maid — Cleaning Business Style</h3>
+              <p>Trust-focused cleaning website featuring room-based booking estimators, recurring schedule options, and automated SMS reminders.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.mollymaid.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">mollymaid.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 4: Clean River Water Store -->
+          <article class="portfolio-card spotlight-card reveal" data-category="ecommerce">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.cleanriver.us/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/04-cleanriver.jpg" alt="Clean River Water Store Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 04 • WATER &amp; WELLNESS</span>
+                <a href="https://www.cleanriver.us/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Purified Water &amp; Hydration Store</span>
+                <span class="mono-tag muted">E-COMMERCE + DELIVERY</span>
+              </div>
+              <h3>Clean River — Hydration &amp; Delivery Style</h3>
+              <p>Crisp health-focused storefront highlighting alkaline water refills, filtration systems, local delivery booking, and subscription reminders.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.cleanriver.us/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">cleanriver.us ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 5: Complete Concessions -->
+          <article class="portfolio-card spotlight-card reveal" data-category="ecommerce">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.completeconcession.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/05-concessions.jpg" alt="Complete Concessions Food Truck &amp; Trailer Website Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 05 • FOOD TRUCKS</span>
+                <a href="https://www.completeconcession.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Custom Food Trucks &amp; Trailers</span>
+                <span class="mono-tag muted">QUOTES + SHOWCASE</span>
+              </div>
+              <h3>Complete Concessions — Custom Builds Style</h3>
+              <p>High-impact industrial showcase featuring custom concession trailer builds, spec galleries, financing lead capture, and consultation booking.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.completeconcession.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">completeconcession.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 6: Jordan Taylor Enterprises (Legally Black) -->
+          <article class="portfolio-card spotlight-card reveal" data-category="professional">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.jordantaylorenterprises.com/pages/legally-black</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/06-jordantaylor.jpg" alt="Jordan Taylor Enterprises Legally Black Page Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 06 • PODCAST &amp; CONSULTING</span>
+                <a href="https://www.jordantaylorenterprises.com/pages/legally-black" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Speaking, Media &amp; Consulting</span>
+                <span class="mono-tag muted">MEDIA + BOOKING</span>
+              </div>
+              <h3>Jordan Taylor Enterprises — Legally Black</h3>
+              <p>Bold personal brand and podcast hub with episode embeds, speaking engagement bookings, email newsletter signup, and merch integration.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.jordantaylorenterprises.com/pages/legally-black" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">jordantaylorenterprises.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 7: Smile Partners USA -->
+          <article class="portfolio-card spotlight-card reveal" data-category="professional">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://smilepartnersusa.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/07-dental.jpg" alt="Smile Partners USA Dental Practice Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 07 • DENTAL</span>
+                <a href="https://smilepartnersusa.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Dental &amp; Healthcare Network</span>
+                <span class="mono-tag muted">PATIENT BOOKING</span>
+              </div>
+              <h3>Smile Partners USA — Dental Network Style</h3>
+              <p>Trust-building healthcare design with multi-location practice finder, patient appointment requests, and automated follow-up workflows.</p>
+              <div class="portfolio-footer">
+                <a href="https://smilepartnersusa.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">smilepartnersusa.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 8: Real Estate -->
+          <article class="portfolio-card spotlight-card reveal" data-category="professional">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.redfin.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/08-realestate.jpg" alt="Real Estate Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 08 • REAL ESTATE</span>
+                <a href="https://www.redfin.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Real Estate &amp; Property Agency</span>
+                <span class="mono-tag muted">LISTINGS + VIEWINGS</span>
+              </div>
+              <h3>Redfin — Property &amp; Real Estate Style</h3>
+              <p>Conversion-driven property showcase with neighbourhood filters, viewing appointment booking, and CRM lead-routing automation.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.redfin.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">redfin.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 9: Roofing -->
+          <article class="portfolio-card spotlight-card reveal" data-category="homeservices">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.mrroof.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/09-roofing.jpg" alt="Roofing Company Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 09 • ROOFING</span>
+                <a href="https://www.mrroof.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Roofing &amp; Construction</span>
+                <span class="mono-tag muted">INSPECTION QUOTES</span>
+              </div>
+              <h3>Mr. Roof — Roofing Contractor Style</h3>
+              <p>High-trust contractor layout highlighting 5-star review walls, free roof inspection scheduling, and automated estimate follow-ups.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.mrroof.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">mrroof.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 10: Landscaping -->
+          <article class="portfolio-card spotlight-card reveal" data-category="homeservices">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.brightview.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/10-landscaping.jpg" alt="Landscaping Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 10 • LANDSCAPING</span>
+                <a href="https://www.brightview.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Landscaping &amp; Garden Design</span>
+                <span class="mono-tag muted">GALLERY + PACKAGES</span>
+              </div>
+              <h3>BrightView — Landscaping &amp; Outdoor Style</h3>
+              <p>Visual-first outdoor transformation showcase with service area guides, recurring maintenance plans, and site-visit booking.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.brightview.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">brightview.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 11: Sharp Clean Construction Website -->
+          <article class="portfolio-card spotlight-card reveal" data-category="homeservices">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.clarkconstruction.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/11-construction.jpg" alt="Sharp Clean Construction Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 11 • CONSTRUCTION</span>
+                <a href="https://www.clarkconstruction.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Construction &amp; Civil Engineering</span>
+                <span class="mono-tag muted">PORTFOLIO + BID REQUESTS</span>
+              </div>
+              <h3>Clark Construction — Sharp &amp; Clean Build Style</h3>
+              <p>Architectural, grid-driven construction showcase with project case studies, safety &amp; capability metrics, and instant tender consultation forms.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.clarkconstruction.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">clarkconstruction.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 12: Sharp Clean Restaurant Website -->
+          <article class="portfolio-card spotlight-card reveal" data-category="hospitality">
+            <div class="browser-bar">
+              <div class="browser-dots"><i></i><i></i><i></i></div>
+              <div class="browser-url">https://www.dishoom.com/</div>
+            </div>
+            <div class="portfolio-shot-wrap">
+              <img class="portfolio-shot" src="images/portfolio/12-restaurant.jpg" alt="Sharp Clean Restaurant Website Homepage Preview" loading="lazy" />
+              <div class="portfolio-hover-overlay">
+                <span class="niche-badge">SAMPLE 12 • RESTAURANT</span>
+                <a href="https://www.dishoom.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime">VISIT LIVE SITE ↗</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="niche-badge">Restaurant &amp; Dining Experience</span>
+                <span class="mono-tag muted">MENUS + TABLE BOOKING</span>
+              </div>
+              <h3>Dishoom — Sharp &amp; Clean Restaurant Style</h3>
+              <p>Editorial hospitality website featuring clean mobile-first menus, effortless table reservations, gift vouchers, and VIP guest email flows.</p>
+              <div class="portfolio-footer">
+                <a href="https://www.dishoom.com/" target="_blank" rel="noopener noreferrer" class="portfolio-url-link">dishoom.com ↗</a>
+                <a href="services.html" class="mono-tag accent">Build Similar (£100+) →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. TESTIMONIALS SECTION (White Contrast Section) -->
+    <section class="section section-light" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="mono-index-dark">(05) CLIENT TESTIMONIALS</span>
+          <h2 class="section-title-dark">Trusted by Founders &amp; Growing Brands.</h2>
+          <p class="section-desc-dark">
+            Real outcomes from clients across e-commerce, consulting, healthcare, and local services who worked directly with Grace Midex.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="t-top">
+              <span class="t-tag">WEBFLOW + KLAVIYO</span>
+              <span class="t-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+            <p class="t-quote">
+              “Grace Midex rebuilt our storefront and set up our entire Klaviyo abandoned cart and welcome flow. Within 30 days, automated email revenue jumped by 240%.”
+            </p>
+            <div class="t-footer">
+              <div class="t-author">
+                <strong>Elena Vance</strong>
+                <span>Founder, Lumina Skincare</span>
+              </div>
+              <span class="t-metric">+240% Email Rev</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="t-top">
+              <span class="t-tag">CALENDLY + ZAPIER + CRM</span>
+              <span class="t-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+            <p class="t-quote">
+              “Our booking setup used to be a mess of manual emails. Grace integrated Acuity, Stripe deposits, and Zapier into our CRM in under a week. Worth every pound.”
+            </p>
+            <div class="t-footer">
+              <div class="t-author">
+                <strong>Marcus Thorne</strong>
+                <span>Director, Thorne Advisory</span>
+              </div>
+              <span class="t-metric">14 hrs/wk Saved</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="t-top">
+              <span class="t-tag">SHOPIFY + MAKE.COM</span>
+              <span class="t-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+            <p class="t-quote">
+              “Sharp design eye and deep technical skill. Not only did Grace deliver a fast Shopify site, they automated order routing with Make.com so we never miss a fulfillment.”
+            </p>
+            <div class="t-footer">
+              <div class="t-author">
+                <strong>Sarah Jenkins</strong>
+                <span>Operations Lead, PeakGear</span>
+              </div>
+              <span class="t-metric">99/100 Speed</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="testimonials-cta reveal">
+          <a href="contact.html" class="pill-btn pill-black pill-lg" data-magnetic>
+            <span>BOOK YOUR £5 CONSULTATION NOW</span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CTA / CONTACT PREVIEW -->
+    <section class="section section-surface-2" id="contact-cta">
+      <div class="container">
+        <div class="calc-banner-card reveal">
+          <div class="calc-banner-info">
+            <span class="mono-tag accent">(06) READY TO START?</span>
+            <h3>Book Your Compulsory £5 Consultation or Chat on WhatsApp</h3>
+            <p>Email: <strong>graceadex68@gmail.com</strong> • WhatsApp: <strong>+44 7533 979613</strong></p>
+          </div>
+          <div class="calc-banner-right">
+            <a href="contact.html" class="pill-btn pill-lime pill-lg" data-magnetic>
+              <span>BOOK CONSULTATION (£5) ↗</span>
+            </a>
+            <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer" class="pill-btn pill-ghost pill-lg" data-magnetic>
+              <span>WHATSAPP +44 7533 979613 ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-link">
+          <svg class="brand-mark-sm" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="16" fill="#131313" stroke="rgba(182,244,25,0.45)" stroke-width="2" />
+            <path d="M44 22H28C22.4772 22 18 26.4772 18 32C18 37.5228 22.4772 42 28 42H37V32.5H28.5" stroke="#b6f419" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="46" cy="42" r="4" fill="#b6f419" />
+          </svg>
+          <div class="brand-wordmark-wrap">
+            <span class="brand-wordmark-sm">G <span class="accent">MIDEX</span></span>
+            <span class="brand-sub">GRACE MIDEX</span>
+          </div>
+        </a>
+        <p class="footer-copy">
+          High-impact website design, email marketing, booking setups, and workflow automation across all major platforms — starting at £100.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <span class="mono-tag accent">SERVICES (£100+)</span>
+        <a href="services.html">01. Website Design</a>
+        <a href="services.html">02. Email Marketing</a>
+        <a href="services.html">03. Booking Setup</a>
+        <a href="services.html">04. Automation &amp; Integration</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="mono-tag accent">PAGES</span>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services &amp; Calculator</a>
+        <a href="#portfolio">Portfolio (12 Niches)</a>
+        <a href="contact.html">Book Consultation (£5)</a>
+      </div>
+
+      <div class="footer-col">
+        <span class="mono-tag accent">CONNECT</span>
+        <a href="mailto:graceadex68@gmail.com">graceadex68@gmail.com</a>
+        <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer">+44 7533 979613 (WhatsApp)</a>
+        <a href="contact.html">£5 Compulsory Consultation ↗</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year">2026</span> Grace Midex (G MIDEX). All rights reserved.</span>
+      <span class="mono-tag">DESIGNED &amp; AUTOMATED WITH PRECISION</span>
+    </div>
+  </footer>
+
+  <!-- Floating Calculator Popup Bar (appears when services are picked) -->
+  <div class="calc-floating-popup" id="calc-floating-popup" aria-live="polite">
+    <div class="calc-popup-meta">
+      <span class="calc-popup-count" id="calc-popup-count">0 SERVICES PICKED</span>
+      <span class="calc-popup-total" id="calc-popup-total">£5 TOTAL</span>
+      <span class="calc-popup-sub">Includes £5 compulsory consultation</span>
+    </div>
+    <button type="button" class="pill-btn pill-lime open-modal-btn">VIEW &amp; SUBMIT ↗</button>
+  </div>
+
+  <!-- Floating Bottom Action Bar -->
+  <div class="floating-bar" aria-label="Quick Contact">
+    <a href="https://wa.me/447533979613" target="_blank" rel="noopener noreferrer" class="pill-btn pill-lime" data-magnetic>
+      <span>WHATSAPP CHAT</span>
+      <span class="arrow">↗</span>
+    </a>
+    <button type="button" class="float-icon-btn open-modal-btn" aria-label="Open Project Calculator Modal" data-magnetic>🧮</button>
+  </div>
+
+  <!-- Project Calculator Popup Modal -->
+  <div class="modal-backdrop" id="quote-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="mono-tag accent">G MIDEX // PROJECT CALCULATOR</span>
+          <h3 id="modal-title">Your Custom Project Quote (£100+ / Service)</h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      </div>
+
+      <div class="calc-breakdown-box" id="calc-breakdown-box"></div>
+
+      <div class="calc-grand-row">
+        <span>ESTIMATED TOTAL (INCL. £5 CONSULTATION)</span>
+        <strong id="calc-grand-total">£5</strong>
+      </div>
+
+      <form id="modal-form">
+        <div class="form-row" style="margin-bottom: 12px;">
+          <div class="form-group">
+            <label for="m-email">Your Email <span class="req">*</span></label>
+            <input type="email" id="m-email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="m-phone">Phone / WhatsApp <span class="req">*</span></label>
+            <input type="tel" id="m-phone" placeholder="+44 7xxx xxx xxx" required />
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom: 12px;">
+          <label for="m-details">Project Goal / Notes</label>
+          <textarea id="m-details" rows="2" placeholder="Briefly describe your business and timeline..."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="pill-btn pill-lime pill-lg">SUBMIT VIA WHATSAPP ↗</button>
+          <button type="button" id="modal-email-btn" class="pill-btn pill-ghost pill-lg">SUBMIT VIA EMAIL ↗</button>
+          <button type="button" id="clear-calc-btn" class="pill-btn pill-dark">CLEAR</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
